@@ -1,0 +1,90 @@
+{
+  "match_id": "ipl2026_match66",
+  "title": "GT vs CSK — IPL 2026, Match 66",
+  "venue": "Narendra Modi Stadium, Ahmedabad",
+  "date": "2026-05-21",
+  "status": "live",
+  "toss": "CSK won toss, elected to bowl first",
+  "batting_team": "Gujarat Titans",
+  "bowling_team": "Chennai Super Kings",
+  "innings": 1,
+  "score": { "runs": 0, "wickets": 0, "overs": "0.0" },
+  "current_run_rate": 0.0,
+  "required_run_rate": null,
+  "teams": {
+    "GT": {
+      "name": "Gujarat Titans",
+      "short": "GT",
+      "color": "#1C4B9B",
+      "playing_xi": [
+        { "name": "Sai Sudharsan", "role": "Batsman", "batting_order": 1,
+          "season_stats": { "runs": 487, "avg": 54.1, "sr": 155.4, "fifties": 5, "hundreds": 1 },
+          "form": "🔥 5 fifties + 1 century in last 7 innings" },
+        { "name": "Shubman Gill", "role": "Batsman (C)", "batting_order": 2,
+          "season_stats": { "runs": 520, "avg": 52.0, "sr": 162.5, "fifties": 4, "hundreds": 1 },
+          "form": "4 consecutive 50+ scores" },
+        { "name": "Jos Buttler", "role": "WK-Batsman", "batting_order": 3,
+          "season_stats": { "runs": 310, "avg": 34.4, "sr": 148.0 } },
+        { "name": "Nishant Sindhu", "role": "All-rounder", "batting_order": 4,
+          "season_stats": { "runs": 198, "avg": 28.3, "sr": 140.0 } },
+        { "name": "Washington Sundar", "role": "All-rounder", "batting_order": 5,
+          "season_stats": { "runs": 145, "avg": 24.2, "sr": 135.0, "wickets": 9 } },
+        { "name": "Jason Holder", "role": "All-rounder", "batting_order": 6,
+          "season_stats": { "runs": 112, "avg": 22.4, "sr": 142.0, "wickets": 8 } },
+        { "name": "Rahul Tewatia", "role": "All-rounder", "batting_order": 7,
+          "season_stats": { "runs": 189, "avg": 31.5, "sr": 168.0 } },
+        { "name": "Rashid Khan", "role": "Bowler", "batting_order": 8,
+          "season_stats": { "wickets": 16, "economy": 7.2, "avg": 18.4 },
+          "form": "16 wickets in 13 matches, key middle-overs weapon" },
+        { "name": "Kagiso Rabada", "role": "Bowler", "batting_order": 9,
+          "season_stats": { "wickets": 14, "economy": 8.9, "avg": 22.1 } },
+        { "name": "Arshad Khan", "role": "Bowler", "batting_order": 10,
+          "season_stats": { "wickets": 10, "economy": 8.4, "avg": 24.0 } },
+        { "name": "Mohammed Siraj", "role": "Bowler", "batting_order": 11,
+          "season_stats": { "wickets": 11, "economy": 9.1, "avg": 26.3 } }
+      ]
+    },
+    "CSK": {
+      "name": "Chennai Super Kings",
+      "short": "CSK",
+      "color": "#F9CD05",
+      "playing_xi": [
+        { "name": "Ruturaj Gaikwad", "role": "Batsman (C)", "batting_order": 1,
+          "season_stats": { "runs": 398, "avg": 33.2, "sr": 131.0 },
+          "weakness": "Powerplay SR 121 — lowest among 200+ run scorers" },
+        { "name": "Sanju Samson", "role": "WK-Batsman", "batting_order": 2,
+          "season_stats": { "runs": 445, "avg": 40.5, "sr": 152.0 } },
+        { "name": "Urvil Patel", "role": "Batsman", "batting_order": 3,
+          "season_stats": { "runs": 210, "avg": 26.2, "sr": 160.0 } },
+        { "name": "Dewald Brevis", "role": "Batsman", "batting_order": 4,
+          "season_stats": { "runs": 278, "avg": 30.9, "sr": 162.0 } },
+        { "name": "Shivam Dube", "role": "All-rounder", "batting_order": 5,
+          "season_stats": { "runs": 312, "avg": 34.7, "sr": 170.0 } },
+        { "name": "Prashant Veer", "role": "All-rounder", "batting_order": 6,
+          "season_stats": { "runs": 88, "avg": 17.6, "sr": 128.0 } },
+        { "name": "Akeal Hosein", "role": "Bowler", "batting_order": 7,
+          "season_stats": { "wickets": 8, "economy": 7.8 } },
+        { "name": "Anshul Kamboj", "role": "Bowler", "batting_order": 8,
+          "season_stats": { "wickets": 12, "economy": 8.5 } },
+        { "name": "Spencer Johnson", "role": "Bowler", "batting_order": 9,
+          "season_stats": { "wickets": 9, "economy": 9.2 } },
+        { "name": "Noor Ahmad", "role": "Bowler", "batting_order": 10,
+          "season_stats": { "wickets": 11, "economy": 7.9 } },
+        { "name": "Mukesh Choudhary", "role": "Bowler", "batting_order": 11,
+          "season_stats": { "wickets": 7, "economy": 9.8 } }
+      ]
+    }
+  },
+  "context": {
+    "gt_situation": "Qualified for playoffs, pushing for top-2 finish",
+    "csk_situation": "Must win to stay alive in playoff race",
+    "venue_stats": "NM Stadium Ahmedabad avg 1st innings: 178. Dew factor expected.",
+    "h2h": "GT lead CSK 4-3 all time in IPL"
+  },
+  "ai_insights_seed": [
+    "Rashid Khan's economy spikes vs left-handers in overs 13-16",
+    "Sai Sudharsan has 148 powerplay SR but averages 178 SR in overs 11-15",
+    "Ruturaj Gaikwad powerplay SR of 121 is a key weakness for CSK",
+    "Dew factor at NM Stadium benefits chasing team — CSK made the right call"
+  ]
+}
